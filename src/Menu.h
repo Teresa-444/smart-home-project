@@ -7,7 +7,7 @@ class Menu {
 private:
     SmartHome& home;
 
-    // մենյուի գործողությունները
+    
     void printMenu() const;
     void showStatus() const;
     void advanceTime();
