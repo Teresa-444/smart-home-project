@@ -1,0 +1,4 @@
+TIME|18:00
+LIGHT|Lamp|Kitchen|1|1|18:00|18:05
+CURTAIN|Blind|Bedromm|0|1|18:02|18:04
+THERMOSTAT|Main|Hall|1|22.0|22.0
