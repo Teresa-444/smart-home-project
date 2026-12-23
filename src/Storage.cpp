@@ -10,7 +10,6 @@
 #include "Thermostat.h"
 
 namespace {
-    // "a|b|c" → {"a", "b", "c"}
     std::vector<std::string> split(const std::string& text, char delimiter) {
         std::vector<std::string> parts;
         std::string part;
