@@ -37,7 +37,7 @@ std::string Thermostat::modeToString() const {
     return "UNKNOWN";
 }
 
-void Thermostat::update(const Time& /*now*/) {
+void Thermostat::update(const Time&) {
     if (!isOn()) {
         mode = Mode::IDLE;
         return;
